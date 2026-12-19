@@ -1,0 +1,1 @@
+import{t as r}from"./chunk-DsgswFZB.js";import"./bcdice-loader-DW_31Mgh.js";import"./chunk-Cv4-Ch_x.js";var s={"FinalFantasyXIV.en_us":{en_us:{FinalFantasyXIV:{directhit:`Direct Hit`,normalhit:`Only Base Effect`}}},"FinalFantasyXIV.ja_jp":{ja_jp:{FinalFantasyXIV:{directhit:`ダイレクトヒット`,normalhit:`基本効果のみ`}}}};r(s);export{s as TRANSLATIONS};

@@ -1,0 +1,1 @@
+import{t as r}from"./chunk-DsgswFZB.js";import"./bcdice-loader-DW_31Mgh.js";import"./chunk-Cv4-Ch_x.js";var i={"MagicPunk.ja_jp":{ja_jp:{MagicPunk:{bad_beat:`失敗(BB)`,jackpot:`成功(JP)`,success:`成功(%<value>d)`}}},"MagicPunk.ko_kr":{ko_kr:{MagicPunk:{bad_beat:`실패(BB)`,jackpot:`성공(JP)`,success:`성공(%<value>d)`}}}};r(i);export{i as TRANSLATIONS};

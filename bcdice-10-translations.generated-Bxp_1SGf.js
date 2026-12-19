@@ -1,0 +1,1 @@
+import{t as r}from"./chunk-DsgswFZB.js";import"./bcdice-loader-DW_31Mgh.js";import"./chunk-Cv4-Ch_x.js";var p={"Bloodorium.ja_jp":{ja_jp:{Bloodorium:{triumph:`《トライアンフ》(*%{triumph})`}}},"Bloodorium.ko_kr":{ko_kr:{Bloodorium:{triumph:`《트라이엄프》(*%{triumph})`}}}};r(p);export{p as TRANSLATIONS};
