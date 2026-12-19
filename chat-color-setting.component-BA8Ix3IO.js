@@ -1,0 +1,1 @@
+import{i as Xe,n as Fe}from"./chunk-hinWcepO.js";import"./main-U7NIKHOO.js";export{Xe as ChatColorSettingComponent};

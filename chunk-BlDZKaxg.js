@@ -1,0 +1,1 @@
+function G(t,o,M){let e=t.top-o.height-8,n=t.bottom+8,i=e>=8?e:n;return{left:h(t.left+(t.right-t.left)/2-o.width/2,M.width,o.width),top:h(i,M.height,o.height)}}function h(t,o,M){return Math.round(Math.max(8,Math.min(t,Math.max(8,o-M-8))))}export{G as t};

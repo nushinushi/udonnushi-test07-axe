@@ -1,0 +1,1 @@
+import{$M as M,YM as Ce,pN as ye}from"./main-U7NIKHOO.js";function p(t,e){let c=Ce(t);return c?e(`feature.character.pictureEffect.preset.${c}`):M(t).map(r=>{let u=e(`feature.character.pictureEffect.kind.${r.kind}`);if(!r.colour)return u;return`${u}(${ye.includes(r.colour)?e(`feature.character.pictureEffect.colour.${r.colour}`):r.colour})`}).join(`・`)}export{p as t};

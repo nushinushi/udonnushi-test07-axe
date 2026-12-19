@@ -1,0 +1,1 @@
+import{FF as Jy,WI as eD,lL as kr,sI as T,xy as E}from"./main-U7NIKHOO.js";var u=(()=>{class t{constructor(){this.elementRef=T(kr),Jy(()=>{let e=this.elementRef.nativeElement;e.focus(),(E(e,`input`)||E(e,`textarea`))&&e.select()})}static{this.ɵfac=function(n){return new(n||t)}}static{this.ɵdir=eD({type:t,selectors:[[``,`appAutoFocus`,``]]})}}return t})();export{u as t};

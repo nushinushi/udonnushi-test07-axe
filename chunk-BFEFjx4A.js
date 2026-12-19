@@ -1,0 +1,2 @@
+import{Bv as s,Ev as w,Oz as u,pR as k}from"./main-U7NIKHOO.js";function d(){if(!u.peerContext.isRoom)return[];if(u.transport!==`server`)return[`peer-to-peer`];let e=[];return!u.isAuthorityOpen&&u.authorityPeerId!==null?e.push(`unsent`):u.hasSendsPending&&e.push(`sending`),(k.instance.hasUploadsPending||w.instance.hasUploadsPending||s.instance.hasUploadsPending)&&e.push(`uploads`),e}function f(e,i){return e.filter(n=>n!==`peer-to-peer`).map(n=>i(`feature.lobby.leaveRoom.${n}`)).join(`
+`)}export{f as n,d as t};

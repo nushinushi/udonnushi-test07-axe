@@ -1,0 +1,1 @@
+import{Oz as u,oR as r}from"./main-U7NIKHOO.js";function m(){return u.authorityPeerId!==null&&!r.isMyselfGameMaster}export{m as t};

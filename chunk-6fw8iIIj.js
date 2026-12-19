@@ -1,0 +1,1 @@
+import{BF as Ko,dz as n}from"./main-U7NIKHOO.js";var r=500;var i=class{constructor(){this.isSaving=Ko(!1),this.percent=Ko(0)}async run(s){this.isSaving()||(this.isSaving.set(!0),this.percent.set(0),await s(n=>this.percent.set(n)),n(r).then(()=>{this.isSaving.set(!1),this.percent.set(0)}))}};export{i as t};

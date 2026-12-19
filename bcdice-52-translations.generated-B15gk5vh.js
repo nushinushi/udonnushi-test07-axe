@@ -1,0 +1,1 @@
+import{t as r}from"./chunk-DsgswFZB.js";import"./bcdice-loader-DW_31Mgh.js";import"./chunk-Cv4-Ch_x.js";var o={"Ventangle.ja_jp":{ja_jp:{Ventangle:{special:`スペシャル`,level_gap:`ギャップボーナス(%<gap>d)`}}},"Ventangle.ko_kr":{ko_kr:{Ventangle:{special:`스페셜`,level_gap:`갭 보너스(%<gap>d)`}}}};r(o);export{o as TRANSLATIONS};
