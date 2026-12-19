@@ -1,0 +1,1 @@
+function n(o){let t=``;for(let e of o){let A=e.codePointAt(0)??0;t+=A>=12449&&A<=12534?String.fromCodePoint(A-96):e.toLowerCase()}return t}function r(o){return n(o.normalize(`NFKC`))}function c(o){return r(o).split(/\s+/).filter(t=>t.length>0)}export{n,r,c as t};

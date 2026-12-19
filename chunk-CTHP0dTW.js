@@ -1,0 +1,1 @@
+import{Ib as d,tI as S}from"./main-U7NIKHOO.js";function n(){return d(import(`./effect-stage-BraN0kM9.js`)).then(r=>r,()=>null)}var a=new S(`EFFECT_STAGE_LOADER`,{providedIn:`root`,factory:()=>n});export{a as t};

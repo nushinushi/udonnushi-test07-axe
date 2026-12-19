@@ -1,0 +1,1 @@
+import{t as a}from"./chunk-Cg7rn01a.js";function n(o,e,s){let t=o.fromScene(e,s);return a(e),{texture:t.texture,dispose:()=>t.dispose()}}export{n as t};

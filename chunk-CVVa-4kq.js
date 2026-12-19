@@ -1,0 +1,1 @@
+import{Lj as d}from"./main-U7NIKHOO.js";function a(n){let r=n.parent;for(;r;){if(r instanceof d)return r;r=r.parent}return null}export{a as t};

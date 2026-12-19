@@ -1,0 +1,1 @@
+import{Cz as m}from"./main-U7NIKHOO.js";function f(t,o){t.collectionOf(o)();for(let r of m.instance.getObjects(o))t.versionOf(r.identifier)()}export{f as t};
