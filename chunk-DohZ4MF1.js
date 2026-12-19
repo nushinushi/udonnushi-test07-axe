@@ -1,0 +1,1 @@
+function t(o,e,n){o[n]=e[n]}function c(o,e,n){let i=e[n];i!==void 0&&(o[n]=i)}export{t as n,c as t};

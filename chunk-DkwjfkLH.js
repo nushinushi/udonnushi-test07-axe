@@ -1,0 +1,1 @@
+import{EB as o}from"./main-U7NIKHOO.js";var r=.5;var _=20;var S=.5;function c(o$1,t){return o(o$1,r,20,t)}export{c as n,r,S as t};

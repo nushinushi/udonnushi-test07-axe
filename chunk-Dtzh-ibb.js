@@ -1,0 +1,1 @@
+import{j as He,rr as md}from"./chunk-Cg7rn01a.js";import{az as r}from"./main-U7NIKHOO.js";function p(e,l={}){let o=new md(r({canvas:e,antialias:!0,alpha:!0},l));return o.outputColorSpace=He,o.setClearColor(0,0),o}function s(e){e.dispose(),e.forceContextLoss()}export{s as n,p as t};

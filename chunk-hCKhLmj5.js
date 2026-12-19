@@ -1,0 +1,1 @@
+var i=[`left`,`right`,`none`];function r(n,o){let e={left:[],right:[],none:[]};for(let t of n)e[o(t)??`none`].push(t);return i.filter(t=>e[t].length>0).map(t=>({side:t,items:e[t]}))}export{r as t};

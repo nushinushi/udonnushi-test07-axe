@@ -1,0 +1,1 @@
+import{tI as S}from"./main-U7NIKHOO.js";function e(){return import(`./model-viewer-CXdvrUGV.js`).then(n=>n,()=>null)}var t=new S(`MODEL_VIEWER_LOADER`,{providedIn:`root`,factory:()=>e});export{t};

@@ -1,0 +1,1 @@
+import{t as D}from"./bcdice-loader-DW_31Mgh.js";import{uz as w}from"./main-U7NIKHOO.js";var o=w(D());function r(n){for(let t of Object.values(n))o.I18n.$load_translation(JSON.stringify(t))}export{r as t};

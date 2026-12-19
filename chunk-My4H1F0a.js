@@ -1,0 +1,1 @@
+import{Cy as c,J as t}from"./main-U7NIKHOO.js";var p=`#app-table-layer`;function f(o,t$1,s,l){return!c(t$1)||!t$1.closest(`#app-table-layer`)||t$1.closest(`button, a, input, select, textarea, [contenteditable], .rotate-grab, [data-hud-control]`)?!1:o.faceAt(s,l,{stopsAt:()=>!0})!==null}export{p as n,f as t};

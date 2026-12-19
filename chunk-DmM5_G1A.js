@@ -1,0 +1,1 @@
+function o(n,e){return e===void 0?n:`${n}:${e}`}export{o as t};
