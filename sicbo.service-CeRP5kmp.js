@@ -1,0 +1,1 @@
+import{r as Q}from"./chunk-Cs-kSliP.js";import"./chunk-POzIpLFv.js";import"./main-U7NIKHOO.js";export{Q as SicboService};

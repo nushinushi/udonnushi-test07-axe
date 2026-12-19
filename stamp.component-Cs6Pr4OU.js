@@ -1,0 +1,1 @@
+import{t as Lt}from"./chunk-BWuvKqJ3.js";import"./main-U7NIKHOO.js";export{Lt as StampComponent};
