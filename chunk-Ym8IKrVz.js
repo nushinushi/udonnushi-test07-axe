@@ -1,0 +1,1 @@
+import{Ms as Q,ZI as fd,pL as lg,sC as _s,sI as T}from"./main-U7NIKHOO.js";function p(c){let n=T(_s),s=T(Q),f=c??(()=>n.canEditTabletop());fd(()=>{f()||lg(()=>s.close())})}export{p as t};

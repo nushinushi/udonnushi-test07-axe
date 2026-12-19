@@ -1,0 +1,1 @@
+import{t as h}from"./chunk-cAnhnju2.js";import{b as Wt}from"./chunk-VQF_GxQb.js";var t=class extends h{constructor(e,s=50){super(e,Wt,s)}};export{t};

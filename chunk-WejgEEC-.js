@@ -1,0 +1,1 @@
+import{az as r}from"./main-U7NIKHOO.js";function n(e,a){let i=a(`feature.chat.lint.${e.code}`,e.params?r({},e.params):void 0);return e.nearName&&(i+=a(`feature.chat.lint.nearName`,{name:e.nearName})),e.via?a(`feature.chat.lint.via`,{name:e.via,finding:i}):i}export{n as t};
